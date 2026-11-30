@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Susan Guadarrama | Training &amp; Communications</title>
+<meta name="description" content="Susan Guadarrama designs training and communications that help teams adopt new tools and ways of working.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #F1F4F2;
+  --ink: #16262B;
+  --muted: #4B5E62;
+  --line: #C9D3D0;
+  --teal: #0F6E7A;
+  --sun: #E8A317;
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #101C20;
+    --ink: #E8EEEC;
+    --muted: #A5B6B9;
+    --line: #2C4046;
+    --teal: #5FC2CE;
+    --sun: #F0B83A;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+a { color: var(--teal); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+header.site { padding: 28px 0; }
+header.site .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.name { font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+nav a { font-family: var(--display); font-weight: 500; margin-left: 22px; color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--teal); text-decoration: underline; }
+
+.hero { padding: 56px 0 24px; }
+h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 7vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+  max-width: 14ch;
+}
+.lede { max-width: 56ch; color: var(--muted); font-size: 1.25rem; margin: 0 0 32px; }
+.btn {
+  display: inline-block;
+  font-family: var(--display);
+  font-weight: 700;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 12px 22px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.btn:hover { background: var(--teal); color: var(--paper); }
+.btn:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+.curve { display: block; width: 100%; height: auto; margin: 40px 0 0; }
+.curve .axis { stroke: var(--line); stroke-width: 2; }
+.curve .path { fill: none; stroke: var(--teal); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s ease-out 0.3s forwards; }
+.curve .dot { fill: var(--sun); opacity: 0; animation: pop 0.4s ease-out 2.5s forwards; }
+.curve text { font-family: var(--display); font-size: 15px; fill: var(--muted); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes pop { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .curve .path { animation: none; stroke-dashoffset: 0; }
+  .curve .dot { animation: none; opacity: 1; }
+}
+
+section { padding: 64px 0 8px; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.9rem; letter-spacing: -0.01em; margin: 0 0 20px; }
+h3 { font-family: var(--display); font-weight: 700; font-size: 1.2rem; margin: 0 0 4px; }
+p { margin: 0 0 16px; max-width: 62ch; }
+
+.do { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.do p { color: var(--muted); font-size: 1.05rem; }
+
+.work { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.work li { padding: 24px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px 32px; grid-template-columns: 1fr; }
+@media (min-width: 720px) { .work li { grid-template-columns: 200px 1fr; } }
+.work .tag { font-family: var(--display); font-weight: 500; color: var(--teal); }
+.work p { margin: 0; color: var(--muted); }
+
+footer { margin-top: 72px; padding: 40px 0 56px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: 1rem; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="name" href="#top">Susan Guadarrama</a>
+    <nav aria-label="Main">
+      <a href="#what-i-do">What I do</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Change lands better when people understand it.</h1>
+      <p class="lede">I design training and communications that help teams adopt new tools and new ways of working.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+
+      <svg class="curve" viewBox="0 0 880 220" role="img" aria-label="A line that dips at the start of a change, then climbs above where it began as people learn and adopt.">
+        <line class="axis" x1="10" y1="200" x2="870" y2="200"/>
+        <path class="path" d="M10 110 C 150 110, 190 175, 330 175 S 520 60, 640 50 S 800 30, 870 28"/>
+        <circle class="dot" cx="870" cy="28" r="9"/>
+        <text x="14" y="94">Announcement</text>
+        <text x="300" y="198" dy="-8">Learning curve</text>
+        <text x="740" y="14">Adoption</text>
+      </svg>
+    </div>
+
+    <section id="what-i-do">
+      <h2>What I do</h2>
+      <div class="do">
+        <div>
+          <h3>Training</h3>
+          <p>[One sentence about the kind of training you build, such as hands-on workshops, job aids, or e-learning.]</p>
+        </div>
+        <div>
+          <h3>Communications</h3>
+          <p>[One sentence about the messages you write, such as announcements, newsletters, or leader talking points.]</p>
+        </div>
+        <div>
+          <h3>Change support</h3>
+          <p>[One sentence about how you help people prepare for and adjust to a change.]</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <ul class="work">
+        <li>
+          <span class="tag">[Project type]</span>
+          <div>
+            <h3>[Project title]</h3>
+            <p>[Two sentences: the challenge, what you made, and the result people noticed.]</p>
+          </div>
+        </li>
+        <li>
+          <span class="tag">[Project type]</span>
+          <div>
+            <h3>[Project title]</h3>
+            <p>[Two sentences: the challenge, what you made, and the result people noticed.]</p>
+          </div>
+        </li>
+        <li>
+          <span class="tag">[Project type]</span>
+          <div>
+            <h3>[Project title]</h3>
+            <p>[Two sentences: the challenge, what you made, and the result people noticed.]</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>[Two or three sentences about your background and how you approach working with people. Write it the way you'd introduce yourself to a new teammate.]</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to talk about a project or a role? Email me at <a href="mailto:you@example.com">you@example.com</a>, or find me on <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Susan Guadarrama</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>
